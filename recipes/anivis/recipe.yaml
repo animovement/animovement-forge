@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   version: "0.2.1.9003"
-  rev: 628cf29de6124e693d33a82e7444db5e2f8e2f38
+  rev: ec6b8d74a02f5a5209f840664ac99165169de12e
 
 package:
   name: r-anivis
@@ -13,7 +13,7 @@ source:
   rev: ${{ rev }}
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   script:
     # Drop dev-only renv files from the git checkout; otherwise the
@@ -29,7 +29,6 @@ requirements:
     - r-rlang
     - r-ggplot2 >=3.5.0
     - r-patchwork
-    - r-marquee
     - r-hms
     - r-cli
     - r-anicore >=0.8.0.9004
@@ -39,7 +38,6 @@ requirements:
     - r-rlang
     - r-ggplot2 >=3.5.0
     - r-patchwork
-    - r-marquee
     - r-hms
     - r-cli
     - r-anicore >=0.8.0.9004
